@@ -1,0 +1,13 @@
+*.gb
+*.gbc
+*.gba
+*.rom
+*.sav
+*.srm
+*.rtc
+*.state
+*.state.*
+*.env
+.env.*
+.DS_Store
+__pycache__/
