@@ -24,3 +24,8 @@
 [変更履歴](CHANGELOG.md) · [検証状況](QA.md)
 
 日本語フォント: [美咲ゴシック第2（門真なむ）](https://littlelimit.net/misaki.htm)
+
+
+## バグ報告
+
+文字化け・誤字・表示崩れ・進行できない問題などに気づいたら、[GitHub Issues](https://github.com/technoman0120/shantae-gbc-jp-patch/issues) の **New issue → バグ報告** から、分かる範囲で教えてください。スクリーンショットは任意です。ROM・セーブデータ・個人情報は添付しないでください。
