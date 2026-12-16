@@ -1,0 +1,26 @@
+name: バグ報告
+description: 文字化け・誤字・表示崩れ・進行できない問題などを報告する
+body:
+  - type: markdown
+    attributes:
+      value: |
+        小さな誤字や、一度だけ起きた不具合も歓迎です。分かる範囲で書いてください。
+        スクリーンショットは任意です。ROM・セーブデータ・個人情報は添付しないでください。
+  - type: input
+    id: environment
+    attributes:
+      label: パッチのバージョンとプレイ環境
+      placeholder: 例：1.0、mGBA 0.10.5／Chromatic実機
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: どこで、何が起きましたか？
+      description: 場所や画面名、直前にした操作、表示された文などを教えてください。
+      placeholder: 例：どうぐやで「なにをおさがし？」の後、商品一覧の矢印が文字化けした。
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 補足（任意）
+      description: 毎回起きるか、スクリーンショットなどがあればお願いします。
