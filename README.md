@@ -19,8 +19,6 @@
 | 2002年オリジナル版 | [shantae-jp-1.0.bps](shantae-jp-1.0.bps) | `E994B59B` | `29B63EFC` |
 | Limited Run Games 再販版 | [shantae-jp-1.0-limited-run.bps](shantae-jp-1.0-limited-run.bps) | `96D2774E` | `AB2262F8` |
 
-照合用のROM登録名：オリジナル版は `Shantae (USA)`、再販版は `Shantae (World) (Limited Run Games)` です。
-
 ## 適用手順
 
 1. 未変更のROM（どちらも **4,194,304バイト**）のCRC32を確認し、表の「適用前 CRC32」に合うBPSを選びます。
