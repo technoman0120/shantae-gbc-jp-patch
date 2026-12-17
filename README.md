@@ -12,12 +12,14 @@
 
 ## ダウンロード
 
-日本語化パッチ **1.0**。お手持ちのGBC版ROMに対応するパッチを1つ選んでください。
+日本語化パッチ **1.0.1**。お手持ちのGBC版ROMに対応するパッチを1つ選んでください。
 
 | 対応版 | BPSパッチ | 適用前 CRC32 | 適用後 CRC32 |
 | --- | --- | --- | --- |
-| 2002年オリジナル版 | [shantae-jp-1.0.bps](shantae-jp-1.0.bps) | `E994B59B` | `29B63EFC` |
-| Limited Run Games 再販版 | [shantae-jp-1.0-limited-run.bps](shantae-jp-1.0-limited-run.bps) | `96D2774E` | `AB2262F8` |
+| 2002年オリジナル版 | [shantae-jp-1.0.1.bps](shantae-jp-1.0.1.bps) | `E994B59B` | `53535484` |
+| Limited Run Games 再販版 | [shantae-jp-1.0.1-limited-run.bps](shantae-jp-1.0.1-limited-run.bps) | `96D2774E` | `435F9F9D` |
+
+旧版 1.0: [2002年オリジナル版](shantae-jp-1.0.bps) / [Limited Run Games 再販版](shantae-jp-1.0-limited-run.bps)
 
 ## 適用手順
 
