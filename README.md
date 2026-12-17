@@ -19,7 +19,6 @@
 | 2002年オリジナル版 | [shantae-jp-1.0.1.bps](shantae-jp-1.0.1.bps) | `E994B59B` | `53535484` |
 | Limited Run Games 再販版 | [shantae-jp-1.0.1-limited-run.bps](shantae-jp-1.0.1-limited-run.bps) | `96D2774E` | `435F9F9D` |
 
-旧版 1.0: [2002年オリジナル版](shantae-jp-1.0.bps) / [Limited Run Games 再販版](shantae-jp-1.0-limited-run.bps)
 
 ## 適用手順
 
